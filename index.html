@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Copilotos y Asistentes Corporativos | Guía Estratégica</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased flex flex-col min-h-screen">
+
+    <!-- Header / Hero Section -->
+    <header class="bg-slate-900 border-b border-slate-800 py-12 px-6 text-center">
+        <div class="max-w-4xl mx-auto">
+            <span class="bg-indigo-500/10 text-indigo-400 text-xs font-semibold px-3 py-1 rounded-full uppercase tracking-wider border border-indigo-500/20">Estrategia & Tecnología IA</span>
+            <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight mt-4 mb-6">Copilotos y Asistentes Corporativos</h1>
+            <p class="text-lg text-slate-400 max-w-2xl mx-auto">Guía integral para el diseño, integración y medición de inteligencia artificial conversacional orientada a potenciar la eficiencia empresarial.</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-grow max-w-6xl mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-3 gap-8">
+        
+        <!-- Módulo 1 -->
+        <section class="bg-slate-900/60 border border-slate-800 rounded-2xl p-6 hover:border-indigo-500/50 transition-all">
+            <div class="w-12 h-12 bg-indigo-500/10 rounded-xl flex items-center justify-center text-indigo-400 text-xl mb-4">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+            </div>
+            <h2 class="text-xl font-bold mb-3">1. Diseño de Asistentes</h2>
+            <p class="text-slate-400 text-sm mb-4">Enfoque centrado en la experiencia de usuario (UX) y Prompt Engineering avanzado:</p>
+            <ul class="text-sm text-slate-300 space-y-2">
+                <li><i class="fa-solid fa-check text-indigo-400 mr-2"></i>Definición precisa de roles y personalidad.</li>
+                <li><i class="fa-solid fa-check text-indigo-400 mr-2"></i>Gestión de contexto y memoria conversacional.</li>
+                <li><i class="fa-solid fa-check text-indigo-400 mr-2"></i>Estrategias de mitigación de alucinaciones.</li>
+            </ul>
+        </section>
+
+        <!-- Módulo 2 -->
+        <section class="bg-slate-900/60 border border-slate-800 rounded-2xl p-6 hover:border-indigo-500/50 transition-all">
+            <div class="w-12 h-12 bg-indigo-500/10 rounded-xl flex items-center justify-center text-indigo-400 text-xl mb-4">
+                <i class="fa-solid fa-network-wired"></i>
+            </div>
+            <h2 class="text-xl font-bold mb-3">2. Integración Empresarial</h2>
+            <p class="text-slate-400 text-sm mb-4">Conexión fluida con la infraestructura corporativa existente:</p>
+            <ul class="text-sm text-slate-300 space-y-2">
+                <li><i class="fa-solid fa-check text-indigo-400 mr-2"></i>APIs seguras y pasarelas de comunicación.</li>
+                <li><i class="fa-solid fa-check text-indigo-400 mr-2"></i>Sincronización con ERPs y bases de datos.</li>
+                <li><i class="fa-solid fa-check text-indigo-400 mr-2"></i>Despliegue escalable en la nube (Cloud/Vercel).</li>
+            </ul>
+        </section>
+
+        <!-- Módulo 3 -->
+        <section class="bg-slate-900/60 border border-slate-800 rounded-2xl p-6 hover:border-indigo-500/50 transition-all">
+            <div class="w-12 h-12 bg-indigo-500/10 rounded-xl flex items-center justify-center text-indigo-400 text-xl mb-4">
+                <i class="fa-solid fa-chart-line"></i>
+            </div>
+            <h2 class="text-xl font-bold mb-3">3. Medición y ROI</h2>
+            <p class="text-slate-400 text-sm mb-4">Evaluación de impacto económico y rendimiento operativo:</p>
+            <ul class="text-sm text-slate-300 space-y-2">
+                <li><i class="fa-solid fa-check text-indigo-400 mr-2"></i>Tasa de adopción y satisfacción de usuario.</li>
+                <li><i class="fa-solid fa-check text-indigo-400 mr-2"></i>Reducción de tiempos de resolución de tareas.</li>
+                <li><i class="fa-solid fa-check text-indigo-400 mr-2"></i>Cálculo de ahorro en horas-hombre.</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <!-- Chatbot Inferior Flotante / Embebido -->
+    <div class="fixed bottom-4 right-4 z-50 w-full max-w-md px-4">
+        <div id="chat-container" class="bg-slate-900 border border-slate-800 rounded-2xl shadow-2xl overflow-hidden flex flex-col transition-all duration-300 h-96">
+            <!-- Chat Header -->
+            <div class="bg-slate-800/80 px-4 py-3 border-b border-slate-700 flex justify-between items-center cursor-pointer" onclick="toggleChat()">
+                <div class="flex items-center space-x-2">
+                    <span class="w-3 h-3 bg-emerald-500 rounded-full animate-pulse"></span>
+                    <span class="font-semibold text-sm">Asistente Experto IA</span>
+                </div>
+                <button class="text-slate-400 hover:text-white"><i class="fa-solid fa-chevron-up" id="chat-icon"></i></button>
+            </div>
+            <!-- Chat Body -->
+            <div id="chat-messages" class="flex-grow p-4 overflow-y-auto space-y-3 text-sm">
+                <div class="bg-slate-800 p-3 rounded-xl max-w-[85%] text-slate-200">
+                    ¡Hola! Pregúntame sobre diseño de copilotos, integración empresarial o medición de ROI. ¿En qué te ayudo hoy?
+                </div>
+            </div>
+            <!-- Chat Input -->
+            <div class="p-3 bg-slate-900 border-t border-slate-800 flex gap-2">
+                <input type="text" id="chat-input" placeholder="Escribe tu consulta..." class="flex-grow bg-slate-950 border border-slate-800 rounded-xl px-3 py-2 text-sm focus:outline-none focus:border-indigo-500 text-slate-200" onkeypress="handleKeyPress(event)">
+                <button onclick="sendMessage()" class="bg-indigo-600 hover:bg-indigo-500 text-white px-4 py-2 rounded-xl text-sm transition-colors"><i class="fa-solid fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script del Chatbot Local -->
+    <script>
+        let isOpen = true;
+        function toggleChat() {
+            const container = document.getElementById('chat-container');
+            const icon = document.getElementById('chat-icon');
+            isOpen = !isOpen;
+            if(isOpen) {
+                container.style.height = '24rem';
+                icon.classList.remove('fa-chevron-down');
+                icon.classList.add('fa-chevron-up');
+            } else {
+                container.style.height = '3.5rem';
+                icon.classList.remove('fa-chevron-up');
+                icon.classList.add('fa-chevron-down');
+            }
+        }
+
+        function handleKeyPress(e) {
+            if (e.key === 'Enter') sendMessage();
+        }
+
+        function sendMessage() {
+            const input = document.getElementById('chat-input');
+            const text = input.value.trim();
+            if(!text) return;
+
+            const messages = document.getElementById('chat-messages');
+            
+            // User Message
+            messages.innerHTML += `<div class="bg-indigo-600 p-3 rounded-xl max-w-[85%] ml-auto text-white">${text}</div>`;
+            input.value = '';
+            messages.scrollTop = messages.scrollHeight;
+
+            // Bot Response Logic
+            setTimeout(() => {
+                let response = "Interesante pregunta. Recuerda que un buen copiloto corporativo debe equilibrar la experiencia de usuario (UX) con una sólida integración a los sistemas de la empresa.";
+                const lower = text.toLowerCase();
+                
+                if(lower.includes('diseño') || lower.includes('rol') || lower.includes('prompt')) {
+                    response = "El diseño de asistentes abarca la definición de la personalidad, el tono corporativo y la estructuración de prompts robustos para evitar alucinaciones.";
+                } else if(lower.includes('integracion') || lower.includes('api') || lower.includes('erp')) {
+                    response = "La integración permite conectar el asistente con bases de datos internas, CRMs y ERPs mediante APIs seguras para consultar información en tiempo real.";
+                } else if(lower.includes('medicion') || lower.includes('roi') || lower.includes('kpi')) {
+                    response = "Medir el ROI implica calcular el ahorro en horas-hombre, la tasa de adopción del equipo y la reducción en los tiempos de respuesta operativa.";
+                }
+
+                messages.innerHTML += `<div class="bg-slate-800 p-3 rounded-xl max-w-[85%] text-slate-200">${response}</div>`;
+                messages.scrollTop = messages.scrollHeight;
+            }, 600);
+        }
+    </script>
+</body>
+</html>
